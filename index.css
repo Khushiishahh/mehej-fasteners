@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  @apply bg-white font-sans antialiased;
+  color: #0D1B2A;
+}
+
+::selection {
+  background-color: #1b3a6b;
+  color: white;
+}
+
+.container-main {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.section-space {
+  @apply py-20 lg:py-28;
+}
+
+/* Section label pill */
+.section-label {
+  display: inline-block;
+  border-radius: 9999px;
+  background-color: rgba(245, 166, 35, 0.15);
+  padding: 6px 16px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #F5A623;
+  margin-bottom: 1rem;
+}
+
+/* Buttons — written in plain CSS to avoid @apply custom-color issues */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #1B3A6B;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  transition: background-color 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+.btn-primary:hover {
+  background-color: #142e58;
+  transform: translateY(-2px);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-accent {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #F5A623;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0D1B2A;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  transition: background-color 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+.btn-accent:hover {
+  background-color: #e09615;
+  transform: translateY(-2px);
+}
+.btn-accent:active {
+  transform: translateY(0);
+}
+
+.btn-outline-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+.btn-outline-white:hover {
+  background-color: #ffffff;
+  border-color: #ffffff;
+  color: #1B3A6B;
+  transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  border: 2px solid #1B3A6B;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1B3A6B;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+.btn-outline-primary:hover {
+  background-color: #1B3A6B;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-card;
+}
+
+.spec-badge {
+  @apply inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700;
+}
